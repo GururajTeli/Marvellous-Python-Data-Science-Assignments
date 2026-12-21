@@ -1,3 +1,4 @@
+# A function created by a programmer using the def keyword is called a user-defined function.
 # Write a function to accept two numbers and return their multiplication.
 
 def Multiplication(No1, No2):
